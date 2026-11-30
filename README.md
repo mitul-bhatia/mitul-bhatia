@@ -9,10 +9,10 @@ Most of what I make sits between AI and plain backend work: agent pipelines, rea
 - [HEXARCH](https://github.com/mitul-bhatia/HEXARCH): Harvard vs shared memory in Verilog. 2,000 randomized tests plus 11 scenarios, run on every push.
 - [Readyroom](https://github.com/mitul-bhatia/readyroom-interview-accelerator): practise an interview out loud with a coach that reacts to your answers. Live demo and video in the repo.
 - [Card fraud triage](https://github.com/mitul-bhatia/t011-card-fraud-phase1): ranks unusual transactions for a person to check, trained only on normal spending.
-- [AEGIS](https://github.com/mitul-bhatia/Aegis): agents that find a vulnerability, try to exploit it, patch it and check the patch.
+- [AEGIS](https://github.com/mitul-bhatia/Aegis): four agents that find a vulnerability, patch it, review the patch and open the pull request.
 - [NYC taxi MLOps](https://github.com/mitul-bhatia/nyc-taxi-mlops-lab): a trip-time model taken from stub to something you could run in production.
 
-Earlier this year I was AI Agents Lead at Raindeer.social (June) and a backend intern at Kolably (July to September). I'm looking for an internship in AI or backend work.
+This year I was a Core AI Contributor at Raindeer.social (May to July) and a Software Developer and QA Tester at Kolably (July to September). I'm looking for an internship in AI or backend work.
 
 Ship first, then make it better. That's the whole attitude.
 
