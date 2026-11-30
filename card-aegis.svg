@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="230" viewBox="0 0 380 230" role="img" aria-label="AEGIS">
+<rect width="380" height="230" fill="#0B1F4B"/>
+<rect width="8" height="230" fill="#0F7B5F"/>
+<rect y="222" width="380" height="8" fill="#C9A227"/>
+<text x="34" y="46" font-family="'Courier New', monospace" font-size="15" fill="#C9A227">01</text>
+<text x="34" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#F6F3EC">AEGIS</text>
+<text x="34" y="132" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#F6F3EC" fill-opacity="0.88">Finds a vulnerability, patches it,</text>
+<text x="34" y="154" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#F6F3EC" fill-opacity="0.88">reviews the patch, opens the PR.</text>
+<text x="34" y="198" font-family="'Courier New', monospace" font-size="12.5" fill="#5FD0A8">FASTAPI / SEMGREP / DOCKER</text>
+</svg>

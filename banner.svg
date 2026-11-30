@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mitul Bhatia, AI and backend systems">
+<rect width="1200" height="300" fill="#0B1F4B"/>
+<rect x="0" y="288" width="1200" height="12" fill="#C9A227"/>
+<rect x="0" y="0" width="14" height="288" fill="#0F7B5F"/>
+<text x="64" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="96" fill="#F6F3EC">Mitul Bhatia</text>
+<rect x="64" y="160" width="140" height="4" fill="#C9A227"/>
+<text x="64" y="212" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#F6F3EC" fill-opacity="0.9">AI and backend systems, measured.</text>
+<text x="64" y="250" font-family="'Courier New', monospace" font-size="16" fill="#C9A227">B.TECH AI  /  NEWTON SCHOOL OF TECHNOLOGY  /  SONIPAT</text>
+<line x1="760" y1="150" x2="1120" y2="150" stroke="#C9A227" stroke-width="3"/>
+<circle cx="760" cy="150" r="11" fill="#0F7B5F" stroke="#0F7B5F" stroke-width="3"/><circle cx="850" cy="150" r="9" fill="#0B1F4B" stroke="#C9A227" stroke-width="3"/><circle cx="940" cy="150" r="9" fill="#0F7B5F" stroke="#0F7B5F" stroke-width="3"/><circle cx="1030" cy="150" r="9" fill="#0B1F4B" stroke="#C9A227" stroke-width="3"/><circle cx="1120" cy="150" r="11" fill="#0F7B5F" stroke="#0F7B5F" stroke-width="3"/>
+<text x="760" y="196" font-family="'Courier New', monospace" font-size="13" fill="#F6F3EC" fill-opacity="0.75">ingest</text>
+<text x="1096" y="196" font-family="'Courier New', monospace" font-size="13" fill="#F6F3EC" fill-opacity="0.75">ship</text>
+</svg>
