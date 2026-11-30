@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Mitul Bhatia" width="100%">
 
-I'm Mitul. B.Tech in AI at Newton School of Technology (2024 to 2028). I build things until they work, then I measure them.
+I'm Mitul. B.Tech in AI at Newton School of Technology (2024 to 2028), CGPA 9.2. I build things until they work, then I measure them.
 
 Most of what I make sits between AI and plain backend work: agent pipelines, real-time apps, an ML ops setup, and one project where I compared two CPU memory designs in Verilog because I wanted to see the cycle counts myself.
 
