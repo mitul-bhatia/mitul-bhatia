@@ -6,7 +6,7 @@ Most of what I make sits between AI and plain backend work: agent pipelines, ret
 
 <img src="stats.svg" alt="9.2 CGPA, 4 agents in AEGIS, 6 backend test modules, 1 of 2 AI Studio teams" width="100%">
 
-### Main projects
+### Selected work
 
 <table>
 <tr>
@@ -16,14 +16,7 @@ Most of what I make sits between AI and plain backend work: agent pipelines, ret
 </tr>
 </table>
 
-- **[AEGIS](https://github.com/mitul-bhatia/Aegis)**: four agents that find a vulnerability, patch it, review the patch and open the pull request. Exploit checks run in a locked-down container, and six backend test modules cover auth, webhooks and adversarial input.
-- **[Flately](https://github.com/mitul-bhatia/flately)**: roommate and housing matching with weighted preferences, JWT and Google sign-in, and mutual opt-in chat over Socket.IO. I led the five-person team.
-- **[Agrovers](https://github.com/mitul-bhatia/agrovers_wow)**: a Hindi and English soil guidance assistant with Whisper speech input, cached gTTS audio, FAISS retrieval and three-agent PDF reports.
-
-### More work
-
-- [HEXARCH](https://github.com/mitul-bhatia/HEXARCH): Harvard vs shared memory in Verilog, with 2,000 randomized tests run on every push.
-- [Card fraud triage](https://github.com/mitul-bhatia/t011-card-fraud-phase1): ranks unusual transactions for a person to check, trained only on normal spending.
+Also: [HEXARCH](https://github.com/mitul-bhatia/HEXARCH), Harvard vs shared memory in Verilog with 2,000 randomized tests on every push. [Card fraud triage](https://github.com/mitul-bhatia/t011-card-fraud-phase1), ranking unusual transactions for review.
 
 ### Now
 
