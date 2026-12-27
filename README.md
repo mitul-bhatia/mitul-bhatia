@@ -20,7 +20,7 @@ Also: [HEXARCH](https://github.com/mitul-bhatia/HEXARCH), Harvard vs shared memo
 
 ### Now
 
-This year I was a Core AI Contributor at Raindeer.social (May to July) and a Software Developer and QA Tester at Kolably (July to September). I'm looking for an internship in AI or backend work.
+I'm an AI Engineering Intern at eBibil Technologies now (October onwards). This year I was a Core AI Contributor at Raindeer.social (May to July) and a Software Developer and QA Tester at Kolably (July to September). I'm looking for an internship in AI or backend work.
 
 Ship first, then make it better. That's the whole attitude.
 
