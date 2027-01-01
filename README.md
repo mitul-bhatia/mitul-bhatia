@@ -24,4 +24,5 @@ I was an AI Engineering Intern at eBibil Technologies (October to December 2026)
 
 Ship first, then make it better. That's the whole attitude.
 
-[Portfolio](https://portfolio-one-lemon-ky5s9rn5fs.vercel.app) · [Resume](https://portfolio-one-lemon-ky5s9rn5fs.vercel.app/assets/Mitul_Bhatia_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mitul-bhatia-449731300/) · mitul.bhatia2024@nst.rishihood.edu.in
+[Portfolio](https://www.mitulb95.dev) · [Resume](https://www.mitulb95.dev/assets/Mitul_Bhatia_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mitul-bhatia-449731300/) · mitulb120@gmail.com
+
